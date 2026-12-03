@@ -855,7 +855,7 @@
       <div class="section-header aos-init" data-aos="fade-up">
         <span class="section-label">Teaching</span>
         <h2 class="section-title">Academic Instruction</h2>
-        <p class="section-desc">Supporting undergraduate and graduate students in thermodynamics and heat transfer.</p>
+        <p class="section-desc">Supporting undergraduate and graduate students in thermodynamics, heat transfer, and kinematics.</p>
       </div>
 
       <div class="teaching-grid">
@@ -870,8 +870,8 @@
           <span class="role-period">Aug 2023 – Present</span>
           <p class="role-desc">
             Deliver recitations, hold weekly office hours, grade assignments and exams,
-            and support student learning across thermodynamics and heat transfer courses
-            at both undergraduate and graduate levels.
+            and support student learning across thermodynamics, heat transfer, and kinematics
+            courses at both undergraduate and graduate levels.
           </p>
         </div>
 
@@ -915,6 +915,20 @@
                 <span class="tag tag-sm">conduction</span>
                 <span class="tag tag-sm">convection</span>
                 <span class="tag tag-sm">radiation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="course-item" data-reveal="">
+            <div class="course-content">
+              <div class="course-code">MCE 260</div>
+              <h4 class="course-name">Kinematics</h4>
+              <p class="course-level">Undergraduate</p>
+              <p class="course-desc">Motion of mechanisms: position, velocity, and acceleration analysis of planar linkages, plus cams and gear trains.</p>
+              <div class="tag-row">
+                <span class="tag tag-sm">linkages</span>
+                <span class="tag tag-sm">velocity analysis</span>
+                <span class="tag tag-sm">cams</span>
               </div>
             </div>
           </div>
@@ -1112,7 +1126,7 @@
 
   <!-- ═══════════════════════════════════════════ FOOTER ══ -->
   <footer class="footer">
-    <p>Built with pure HTML · CSS · JS &nbsp;·&nbsp; © 2025 Saugat Upreti</p>
+    <p>Built with pure HTML · CSS · JS &nbsp;·&nbsp; © 2026 Saugat Upreti</p>
   </footer>
 
   <!-- Back to top -->
@@ -1123,282 +1137,6 @@
   <!-- Scripts -->
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
-  <!-- ═══════════════ POLYMER TWEAKS PANEL ═══════════════ -->
-  <div id="polyTweaks" class="poly-tweaks" aria-label="Polymer tweaks">
-    <button class="pt-toggle" id="ptToggle" aria-label="Toggle polymer tweaks">
-      <i class="fas fa-sliders-h"></i>
-      <span>Polymer</span>
-    </button>
-    <div class="pt-body" id="ptBody">
-      <div class="pt-head">
-        <h4>Background Polymer</h4>
-        <button class="pt-close" id="ptClose" aria-label="Close">×</button>
-      </div>
-
-      <div class="pt-row">
-        <div class="pt-label"><span>Shear intensity</span><span class="pt-val" id="ptShearVal">2.20×</span></div>
-        <input type="range" id="ptShear" min="0" max="3" step="0.05" value="1">
-        <div class="pt-hint">More shear → chains stretch into red filaments</div>
-      </div>
-
-      <div class="pt-row">
-        <div class="pt-label"><span>Red chain ratio</span><span class="pt-val" id="ptRedVal">11%</span></div>
-        <input type="range" id="ptRed" min="0" max="1" step="0.01" value="0.3">
-        <div class="pt-hint">Fraction of chains forced into high-shear (red) state</div>
-      </div>
-
-      <div class="pt-row">
-        <div class="pt-label"><span>Chain count</span><span class="pt-val" id="ptCountVal">18</span></div>
-        <input type="range" id="ptCount" min="2" max="30" step="1" value="10">
-      </div>
-
-      <div class="pt-row">
-        <div class="pt-label"><span>Opacity</span><span class="pt-val" id="ptOpacityVal">110%</span></div>
-        <input type="range" id="ptOpacity" min="0.1" max="1.5" step="0.05" value="1">
-      </div>
-
-      <div class="pt-row">
-        <div class="pt-label"><span>Trail fade</span><span class="pt-val" id="ptFadeVal">0.75</span></div>
-        <input type="range" id="ptFade" min="0.4" max="1" step="0.01" value="0.85">
-        <div class="pt-hint">Lower → longer motion trails</div>
-      </div>
-
-      <div class="pt-presets">
-        <button class="pt-chip" data-ppreset="calm">Calm</button>
-        <button class="pt-chip" data-ppreset="default">Default</button>
-        <button class="pt-chip pt-chip--active" data-ppreset="storm">Storm</button>
-        <button class="pt-chip" data-ppreset="allred">All Red</button>
-      </div>
-    </div>
-  </div>
-
-  <style>
-    .poly-tweaks {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      z-index: 60;
-      font-family: var(--font-mono, 'JetBrains Mono', monospace);
-    }
-    .pt-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.55rem 0.9rem;
-      background: var(--accent, #1e3a6e);
-      color: #fff;
-      border: 0;
-      border-radius: 24px;
-      font-size: 0.78rem;
-      font-weight: 500;
-      letter-spacing: 0.03em;
-      cursor: pointer;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-      transition: transform .2s, background .2s;
-    }
-    .pt-toggle:hover { transform: translateY(-1px); background: var(--accent-mid, #2d5299); }
-    .pt-body {
-      position: absolute;
-      bottom: calc(100% + 10px);
-      right: 0;
-      width: 280px;
-      background: #fff;
-      border: 1px solid var(--bg-border, #d8d4cc);
-      border-radius: 8px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
-      padding: 0.5rem 0;
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(8px);
-      transition: all .25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .poly-tweaks.open .pt-body { opacity: 1; pointer-events: auto; transform: translateY(0); }
-    .pt-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 0.5rem 1rem 0.75rem;
-      border-bottom: 1px solid var(--bg-border-light, #e8e5df);
-      margin-bottom: 0.5rem;
-    }
-    .pt-head h4 {
-      font-family: var(--font-heading, 'EB Garamond', serif);
-      font-size: 1rem;
-      font-weight: 600;
-      margin: 0;
-      color: var(--text-primary, #1a1814);
-    }
-    .pt-close {
-      background: none;
-      border: 0;
-      font-size: 1.2rem;
-      color: var(--text-muted, #908880);
-      cursor: pointer;
-      line-height: 1;
-      padding: 0 4px;
-    }
-    .pt-close:hover { color: var(--text-primary, #1a1814); }
-    .pt-row { padding: 0.6rem 1rem; }
-    .pt-label {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-secondary, #4a453e);
-      margin-bottom: 0.35rem;
-    }
-    .pt-val { color: var(--accent, #1e3a6e); font-weight: 500; }
-    .pt-row input[type="range"] {
-      -webkit-appearance: none;
-      width: 100%;
-      height: 3px;
-      background: var(--bg-raised, #eeecea);
-      border-radius: 2px;
-      outline: none;
-    }
-    .pt-row input[type="range"]::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      width: 14px; height: 14px;
-      border-radius: 50%;
-      background: var(--accent, #1e3a6e);
-      border: 2px solid #fff;
-      box-shadow: 0 0 0 1px var(--accent, #1e3a6e);
-      cursor: grab;
-    }
-    .pt-row input[type="range"]::-moz-range-thumb {
-      width: 14px; height: 14px;
-      border-radius: 50%;
-      background: var(--accent, #1e3a6e);
-      border: 2px solid #fff;
-      cursor: grab;
-    }
-    .pt-hint {
-      font-size: 0.65rem;
-      color: var(--text-muted, #908880);
-      margin-top: 0.3rem;
-      font-style: italic;
-      font-family: var(--font-body, serif);
-    }
-    .pt-presets {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.3rem;
-      padding: 0.5rem 1rem 0.75rem;
-      border-top: 1px solid var(--bg-border-light, #e8e5df);
-      margin-top: 0.25rem;
-    }
-    .pt-chip {
-      padding: 0.3rem 0.6rem;
-      font-family: inherit;
-      font-size: 0.7rem;
-      background: var(--bg-surface, #f7f6f2);
-      border: 1px solid var(--bg-border, #d8d4cc);
-      border-radius: 4px;
-      color: var(--text-secondary, #4a453e);
-      cursor: pointer;
-      transition: all .15s;
-    }
-    .pt-chip:hover { border-color: var(--accent, #1e3a6e); color: var(--accent, #1e3a6e); }
-    .pt-chip--active {
-      background: var(--accent, #1e3a6e);
-      color: #fff;
-      border-color: var(--accent, #1e3a6e);
-    }
-    @media (max-width: 600px) {
-      .poly-tweaks { bottom: 12px; right: 12px; }
-      .pt-body { width: 250px; }
-    }
-  </style>
-
-  <script>
-  (function() {
-    // Defaults
-    window.POLYMER_TWEAKS = {
-      shearMul: 1, shearBase: 0.015,
-      redRatio: 0.3,
-      count: 10,
-      opacity: 1,
-      fade: 0.85
-    };
-
-    var panel   = document.getElementById('polyTweaks');
-    var toggle  = document.getElementById('ptToggle');
-    var closeB  = document.getElementById('ptClose');
-    var shear   = document.getElementById('ptShear');
-    var red     = document.getElementById('ptRed');
-    var count   = document.getElementById('ptCount');
-    var opacity = document.getElementById('ptOpacity');
-    var fade    = document.getElementById('ptFade');
-
-    var shearVal = document.getElementById('ptShearVal');
-    var redVal   = document.getElementById('ptRedVal');
-    var countVal = document.getElementById('ptCountVal');
-    var opVal    = document.getElementById('ptOpacityVal');
-    var fadeVal  = document.getElementById('ptFadeVal');
-
-    toggle.addEventListener('click', function() { panel.classList.toggle('open'); });
-    closeB.addEventListener('click', function() { panel.classList.remove('open'); });
-
-    function applyStructure() {
-      window.POLYMER_TWEAKS.count = parseInt(count.value, 10);
-      window.POLYMER_TWEAKS.redRatio = parseFloat(red.value);
-      if (window.__polymerRebuild) window.__polymerRebuild();
-    }
-    function applyLive() {
-      window.POLYMER_TWEAKS.shearMul = parseFloat(shear.value);
-      window.POLYMER_TWEAKS.opacity = parseFloat(opacity.value);
-      window.POLYMER_TWEAKS.fade = parseFloat(fade.value);
-    }
-
-    shear.addEventListener('input', function() {
-      shearVal.textContent = parseFloat(shear.value).toFixed(2) + '×';
-      applyLive();
-    });
-    red.addEventListener('input', function() {
-      redVal.textContent = Math.round(parseFloat(red.value) * 100) + '%';
-      applyStructure();
-    });
-    count.addEventListener('input', function() {
-      countVal.textContent = count.value;
-      applyStructure();
-    });
-    opacity.addEventListener('input', function() {
-      opVal.textContent = Math.round(parseFloat(opacity.value) * 100) + '%';
-      applyLive();
-    });
-    fade.addEventListener('input', function() {
-      fadeVal.textContent = parseFloat(fade.value).toFixed(2);
-      applyLive();
-    });
-
-    // Presets
-    var presets = {
-      calm:    { shear: 0.4, red: 0.1, count: 6,  opacity: 0.7, fade: 0.9 },
-      default: { shear: 1.0, red: 0.3, count: 10, opacity: 1.0, fade: 0.85 },
-      storm:   { shear: 2.2, red: 0.6, count: 18, opacity: 1.1, fade: 0.75 },
-      allred:  { shear: 2.8, red: 1.0, count: 14, opacity: 1.0, fade: 0.8 }
-    };
-    document.querySelectorAll('[data-ppreset]').forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        document.querySelectorAll('[data-ppreset]').forEach(function(b) {
-          b.classList.remove('pt-chip--active');
-        });
-        btn.classList.add('pt-chip--active');
-        var p = presets[btn.dataset.ppreset];
-        shear.value = p.shear;   shearVal.textContent = p.shear.toFixed(2) + '×';
-        red.value = p.red;       redVal.textContent = Math.round(p.red * 100) + '%';
-        count.value = p.count;   countVal.textContent = p.count;
-        opacity.value = p.opacity; opVal.textContent = Math.round(p.opacity * 100) + '%';
-        fade.value = p.fade;     fadeVal.textContent = p.fade.toFixed(2);
-        applyLive();
-        applyStructure();
-      });
-    });
-  })();
-  </script>
-
   <script src="assets/js/polymer-canvas.js"></script>
   <script src="assets/js/nav.js" defer=""></script>
   <script src="assets/js/scroll-reveal.js" defer=""></script>
