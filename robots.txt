@@ -39,4 +39,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://saugatupreti.github.io/sitemap.xml
+Sitemap: https://saugatupreti.com.np/sitemap.xml
